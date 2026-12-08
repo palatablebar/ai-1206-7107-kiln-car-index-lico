@@ -1,0 +1,19 @@
+services:
+  kiln-car-index:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "19607:8000"
+    environment:
+      KILN_HOST: "0.0.0.0"
+      KILN_PORT: "8000"
+      KILN_DB_PATH: "/tmp/kiln_car_index/kiln_epoch.sqlite"
+      KILN_AUDIT_EXPORT_PATH: "/tmp/kiln_car_index/audit_export.json"
+      KILN_POLICY_PATH: "configs/kiln_index_policy.json"
+      KILN_CAR_SEED_PATH: "configs/tunnel_car_seed.json"
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 3

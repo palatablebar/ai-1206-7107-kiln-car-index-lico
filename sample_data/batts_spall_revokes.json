@@ -1,0 +1,18 @@
+[
+  {
+    "revoke_id": "rev-spall-01",
+    "car_id": "窑车02号",
+    "reason": "sic_batts_spall",
+    "start_ts": 1735694000,
+    "end_ts": 1735697600,
+    "severity": "critical"
+  },
+  {
+    "revoke_id": "rev-maint-02",
+    "car_id": "KC-003",
+    "reason": "lining_repair",
+    "start_ts": 1735697600,
+    "end_ts": 1735701200,
+    "severity": "maintenance"
+  }
+]

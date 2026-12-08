@@ -1,0 +1,29 @@
+{
+  "k": 3,
+  "cases": [
+    {
+      "query_id": "q-porcelain-1280",
+      "retrieved_ids": ["KC-001", "KC-005", "KC-004"],
+      "relevant_ids": ["KC-001", "KC-005"],
+      "bucket": "high_temp_reduction"
+    },
+    {
+      "query_id": "q-porcelain-1310",
+      "retrieved_ids": ["KC-006", "KC-001"],
+      "relevant_ids": ["KC-006"],
+      "bucket": "soak_zone"
+    },
+    {
+      "query_id": "q-negative-only",
+      "retrieved_ids": ["KC-003", "KC-004"],
+      "relevant_ids": ["KC-009"],
+      "bucket": "all_negative_bucket"
+    },
+    {
+      "query_id": "q-empty-hits",
+      "retrieved_ids": [],
+      "relevant_ids": ["KC-002"],
+      "bucket": "empty_hit_pool"
+    }
+  ]
+}

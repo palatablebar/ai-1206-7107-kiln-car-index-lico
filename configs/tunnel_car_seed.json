@@ -1,0 +1,73 @@
+{
+  "kiln_id": "TK-PORCELAIN-01",
+  "alias_clusters": [
+    ["KC-001", "car_001", "窑车01号", "TC-A01"],
+    ["KC-002", "car_002", "窑车02号", "TC-A02"],
+    ["KC-003", "car_003", "窑车03号", "TC-A03"],
+    ["KC-004", "car_004", "窑车04号", "TC-A04"],
+    ["KC-005", "car_005", "窑车05号", "TC-B05"],
+    ["KC-006", "car_006", "窑车06号", "TC-B06"]
+  ],
+  "seed_cars": [
+    {
+      "event_id": "seed-001",
+      "car_alias": "KC-001",
+      "kiln_track": "TK-A",
+      "slot_index": 1,
+      "firing_zone": "firing_1280",
+      "atmosphere": "reduction",
+      "batts_spec": "SiC-420x380x18",
+      "load_weight_kg": 1350.0,
+      "ware_density_g_cm3": 2.42,
+      "zone_temps_c": [648.0, 1045.0, 1281.0, 1295.0, 422.0],
+      "logical_seq": 1,
+      "updated_ts": 1735689600,
+      "op": "upsert"
+    },
+    {
+      "event_id": "seed-002",
+      "car_alias": "KC-002",
+      "kiln_track": "TK-A",
+      "slot_index": 2,
+      "firing_zone": "soak_1310",
+      "atmosphere": "reduction",
+      "batts_spec": "SiC-420x380x18",
+      "load_weight_kg": 1480.0,
+      "ware_density_g_cm3": 2.46,
+      "zone_temps_c": [652.0, 1052.0, 1288.0, 1310.0, 1308.0, 418.0],
+      "logical_seq": 1,
+      "updated_ts": 1735689600,
+      "op": "upsert"
+    },
+    {
+      "event_id": "seed-003",
+      "car_alias": "KC-003",
+      "kiln_track": "TK-A",
+      "slot_index": 3,
+      "firing_zone": "oxidize_1050",
+      "atmosphere": "oxidation",
+      "batts_spec": "Mullite-450x400x20",
+      "load_weight_kg": 1120.0,
+      "ware_density_g_cm3": 2.28,
+      "zone_temps_c": [640.0, 1050.0, 1062.0, 430.0],
+      "logical_seq": 1,
+      "updated_ts": 1735689600,
+      "op": "upsert"
+    },
+    {
+      "event_id": "seed-004",
+      "car_alias": "KC-004",
+      "kiln_track": "TK-B",
+      "slot_index": 4,
+      "firing_zone": "firing_1280",
+      "atmosphere": "neutral",
+      "batts_spec": "Cordierite-400x360x16",
+      "load_weight_kg": 980.0,
+      "ware_density_g_cm3": 2.18,
+      "zone_temps_c": [650.0, 1038.0, 1276.0, 415.0],
+      "logical_seq": 1,
+      "updated_ts": 1735689600,
+      "op": "upsert"
+    }
+  ]
+}

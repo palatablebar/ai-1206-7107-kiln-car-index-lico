@@ -1,0 +1,17 @@
+{
+  "policy_version": "kiln-index-v1",
+  "rrf_k": 60,
+  "default_top_k": 5,
+  "temperature_scale": 1.25,
+  "density_bandwidth": 0.35,
+  "max_car_load_kg": 2400.0,
+  "allowed_atmospheres": ["oxidation", "reduction", "neutral"],
+  "zone_weights": {
+    "preheat_650": 1.0,
+    "oxidize_1050": 1.15,
+    "firing_1280": 1.35,
+    "soak_1310": 1.4,
+    "cool_420": 0.9
+  },
+  "eval_k": 5
+}
